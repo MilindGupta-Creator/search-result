@@ -1,0 +1,49 @@
+{
+    "people": [
+      {
+        "id": "p1",
+        "name": "Caroline Dribsson",
+        "status": "Unactivated",
+        "avatar": "https://i.pravatar.cc/96?img=65"
+      },
+      {
+        "id": "p2",
+        "name": "Adam Cadribean",
+        "status": "Active 1w ago",
+        "avatar": "https://i.pravatar.cc/96?img=12"
+      },
+      {
+        "id": "p3",
+        "name": "Margareth Cendribbgssen",
+        "status": "Active 1w ago",
+        "avatar": "https://i.pravatar.cc/96?img=32"
+      }
+    ],
+    "files": [
+      {
+        "id": "f1",
+        "title": "final_dribbble_presentation.jpg",
+        "location": "in Presentations",
+        "meta": "Edited 1w ago",
+        "type": "image"
+      },
+      {
+        "id": "f2",
+        "title": "dribbble_animation.avi",
+        "location": "in Videos",
+        "meta": "Added 1y ago",
+        "type": "video"
+      }
+    ],
+    "chats": [
+      {
+        "id": "c1",
+        "name": "John Doe",
+        "message": "Hello, how are you?"
+      }
+    ]
+  }
+  
+  
+  
+  
